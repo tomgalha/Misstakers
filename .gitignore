@@ -1,0 +1,6 @@
+libs/
+build*/
+__pycache__/
+*.zip
+.vs/
+.vscode/

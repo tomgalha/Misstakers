@@ -1,0 +1,4 @@
+Codigo del plugin: GPL v3 (la pide JUCE 7 en su version gratuita). https://www.gnu.org/licenses/gpl-3.0.html
+Usa: JUCE 7.0.12 (GPL v3), NeuralAmpModelerCore 0.6.2 (MIT), Eigen (MPL 2.0), nlohmann/json (MIT), VST3 SDK (GPL v3).
+Letras: Fredoka en el plugin; Caveat, Tiny5, Baloo 2, Bowlby One, Overpass, Gochi Hand y Patrick Hand en las pruebas de arte (todas SIL Open Font License, textos en assets/ y arte/f/).
+Cinta: implementacion propia del modelo de Jiles-Atherton, inspirada en CHOW Tape de Jatin Chowdhury.

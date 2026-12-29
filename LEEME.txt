@@ -1,0 +1,48 @@
+MISSTAKERS - plugin de guitarra (VST3)
+
+INSTALAR O ACTUALIZAR EN WINDOWS
+1. Cerrá el DAW.
+2. Descomprimí el zip entero.
+3. Doble clic en "Instalar o actualizar.bat" y aceptá el permiso de administrador.
+   Reemplaza la versión anterior solo. Tus proyectos no se tocan.
+4. Solo la primera vez, volvé a escanear los plugins:
+   Reaper: Options > Preferences > Plug-ins > VST > Re-scan.
+   Ableton: Preferences > Plug-Ins, prendé las carpetas VST3 y tocá Rescan.
+Si preferís hacerlo a mano, copiá la carpeta "Misstakers.vst3" a
+C:\Program Files\Common Files\VST3
+
+INSTALAR EN LINUX
+Copiá la carpeta "Misstakers.vst3" a ~/.vst3 y volvé a escanear.
+
+CONTROLES
+Compresor      empareja las notas y les da brillo (alto = tapping)
+Distorsión     de limpio a roto
+2a guitarra    duplica la guitarra del otro lado
+Reverb + eco   de cerca a lejos; el eco sigue el tempo del tema
+Cinta          cassette gastado: satura suave, come agudos y hace temblar la
+               afinación. De 3 a 5 suena bien lo-fi; en 0 está apagada
+Chorus Juno    botones I y II: uno, el otro, los dos juntos o ninguno
+Volumen        salida
+Doble clic en una perilla la vuelve a su lugar.
+
+PRESETS
+La etiqueta de arriba a la derecha. Hay ocho de fábrica y podés guardar los
+tuyos con "guardar lo que suena...": escribí el nombre y Enter. El asterisco
+avisa que moviste algo. Los tuyos quedan en %APPDATA%\Misstakers\Presets
+(en Linux, ~/.config/Misstakers/Presets).
+
+CONGELAR
+Tocá el sol: se hace de noche y el último segundo y pico que tocaste queda
+sonando como un colchón, para tocar encima. Tocá la luna para soltarlo.
+Si lo prendés en silencio, espera a que toques algo.
+
+AFINADOR
+Arranca apagado: el pájaro duerme en el nido. Clic en el pájaro para prenderlo
+y otro clic para apagarlo. Mientras está prendido, la guitarra no suena. Con el afinador prendido, tocá una cuerda. Si el pájaro está a la izquierda del nido, tensá; si está a
+la derecha, aflojá. Cuando canta en el nido, está afinada.
+Clic en F A C G C E para cambiar de afinación.
+
+TU AMPLI
+Clic en el ampli > "cargar un ampli .nam..." (los de TONE3000), o arrastrá el
+archivo a la ventana. Si la captura ya trae gabinete, destildá "sumarle gabinete".
+El plugin recuerda dónde está el archivo: no lo muevas de lugar.
